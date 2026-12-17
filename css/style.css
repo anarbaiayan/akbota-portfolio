@@ -420,6 +420,11 @@ figcaption { font-size: .9rem; color: var(--ink-2); margin-top: 10px; }
 .letters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-left: var(--gut); }
 .letters .soon { min-height: 240px; }
 .soon-why { margin-left: var(--gut); min-height: 280px; }
+.why-body { margin-left: var(--gut); }
+.why-body .lede { max-width: 36em; }
+.why-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 3vw, 48px); margin-top: clamp(32px, 4vw, 56px); }
+.why-cols > div { border-top: 1px solid var(--rule); padding-top: 18px; }
+.why-q { font: italic 600 1.15rem/1.3 var(--serif); color: var(--red); margin-bottom: 10px; }
 .soon-why p:not(.soon-title) { font-size: 1.05rem; }
 
 /* ---------- contact / colophon ---------- */
@@ -482,6 +487,7 @@ figcaption { font-size: .9rem; color: var(--ink-2); margin-top: 10px; }
   .reel { grid-template-columns: repeat(5, 46vw); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
   .reel figure { scroll-snap-align: start; }
   .masonry { grid-template-columns: repeat(3, 1fr); }
+  .why-cols { grid-template-columns: 1fr; max-width: 62ch; }
 }
 
 @media (max-width: 760px) {
